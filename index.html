@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKINMETRIC | Научный подход к уходу за кожей</title>
+    <meta name="description" content="Уходовая косметика SKINMETRIC. Измеримый результат, клинически доказанная эффективность и инновационные активные ингредиенты.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">SKINMETRIC</a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#philosophy" class="nav-link">Философия</a></li>
+                    <li><a href="#products" class="nav-link">Продукты</a></li>
+                    <li><a href="#science" class="nav-link">Наука</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="cart-btn" aria-label="Корзина">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16.5 7.5V6C16.5 3.51472 14.4853 1.5 12 1.5C9.51472 1.5 7.5 3.51472 7.5 6V7.5M6 7.5H18C18.8284 7.5 19.5 8.17157 19.5 9V19.5C19.5 20.3284 18.8284 21 18 21H6C5.17157 21 4.5 20.3284 4.5 19.5V9C4.5 8.17157 5.17157 7.5 6 7.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" aria-label="Открыть меню">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="assets/images/hero-bg.png" alt="SKINMETRIC Lab" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title animate-up">Измеримый<br>результат.</h1>
+            <p class="hero-subtitle animate-up delay-1">Клинически доказанная эффективность и инновационные активные ингредиенты для безупречной кожи.</p>
+            <div class="hero-buttons animate-up delay-2">
+                <a href="#products" class="btn btn-primary">Смотреть продукты</a>
+                <a href="#science" class="btn btn-secondary">Узнать больше</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Скролл</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="philosophy section">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2 class="section-title">Формула идеальной кожи</h2>
+                <p class="section-desc">Мы объединяем передовые научные исследования и чистые компоненты для создания ухода, который действительно работает.</p>
+            </div>
+            
+            <div class="philosophy-grid">
+                <div class="philosophy-card animate-on-scroll">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M7.5 12L10.5 15L16.5 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Клинически доказано</h3>
+                    <p class="card-text">Каждая формула проходит строгие клинические испытания для подтверждения эффективности.</p>
+                </div>
+                <div class="philosophy-card animate-on-scroll delay-1">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19.5 8.25L12 12.75M12 12.75L4.5 8.25M12 12.75V21.75M19.5 8.25L12 3.75L4.5 8.25M19.5 8.25V17.25L12 21.75L4.5 17.25V8.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Чистые составы</h3>
+                    <p class="card-text">Без парабенов, сульфатов и искусственных отдушек. Только то, что нужно вашей коже.</p>
+                </div>
+                <div class="philosophy-card animate-on-scroll delay-2">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3.75 13.5L14.25 2.25V10.5H20.25L9.75 21.75V13.5H3.75Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Высокая концентрация</h3>
+                    <p class="card-text">Максимально допустимая концентрация активных веществ для быстрого и стойкого результата.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section bg-light">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Бестселлеры</h2>
+                <a href="#" class="view-all">Смотреть все <span class="arrow">→</span></a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image-wrap">
+                        <img src="assets/images/product-1.png" alt="Serum Niacinamide 10%" class="product-image">
+                        <div class="product-badge">New</div>
+                        <button class="quick-add">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">Сыворотка</div>
+                        <h3 class="product-name">B3 + Zinc PCA Serum</h3>
+                        <div class="product-desc">Ниацинамид 10% + Цинк 1%</div>
+                        <div class="product-price">2 900 ₽</div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll delay-1">
+                    <div class="product-image-wrap">
+                        <img src="assets/images/product-2.png" alt="Peptide Moisturizer" class="product-image">
+                        <button class="quick-add">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">Крем</div>
+                        <h3 class="product-name">Multi-Peptide Complex</h3>
+                        <div class="product-desc">Интенсивный антивозрастной крем</div>
+                        <div class="product-price">4 200 ₽</div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll delay-2">
+                    <div class="product-image-wrap">
+                        <img src="assets/images/product-3.png" alt="AHA/BHA Exfoliant" class="product-image">
+                        <div class="product-badge">Best</div>
+                        <button class="quick-add">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">Тоник</div>
+                        <h3 class="product-name">AHA 8% + BHA 2% Liquid</h3>
+                        <div class="product-desc">Отшелушивающий тоник-эссенция</div>
+                        <div class="product-price">2 500 ₽</div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image-wrap">
+                        <img src="assets/images/product-4.png" alt="Retinol 1% Serum" class="product-image">
+                        <button class="quick-add">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">Сыворотка</div>
+                        <h3 class="product-name">Retinol 1% Night Serum</h3>
+                        <div class="product-desc">Антивозрастная сыворотка с ретинолом</div>
+                        <div class="product-price">3 400 ₽</div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll delay-1">
+                    <div class="product-image-wrap">
+                        <img src="assets/images/product-5.png" alt="Hyaluronic Acid Serum" class="product-image">
+                        <div class="product-badge">Hit</div>
+                        <button class="quick-add">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">Сыворотка</div>
+                        <h3 class="product-name">Hyaluronic Acid 2% + B5</h3>
+                        <div class="product-desc">Интенсивное увлажнение</div>
+                        <div class="product-price">2 800 ₽</div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll delay-2">
+                    <div class="product-image-wrap">
+                        <img src="assets/images/product-6.png" alt="Vitamin C Drops" class="product-image">
+                        <button class="quick-add">В корзину</button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">Эмульсия</div>
+                        <h3 class="product-name">Vitamin C 15% Drops</h3>
+                        <div class="product-desc">Осветляющая сыворотка с витамином С</div>
+                        <div class="product-price">3 900 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Section -->
+    <section id="science" class="science section">
+        <div class="container">
+            <div class="science-wrapper">
+                <div class="science-content animate-on-scroll">
+                    <h2 class="section-title">Инновации в каждой капле</h2>
+                    <p class="science-text">Наши лаборатории используют последние достижения биотехнологий для создания молекул, которые проникают в глубокие слои эпидермиса. Мы не обещаем чудес — мы показываем измеримые результаты.</p>
+                    
+                    <ul class="science-list">
+                        <li>
+                            <div class="list-bullet"></div>
+                            <div class="list-text">
+                                <strong>Микрокапсулирование</strong>
+                                <span>Активные компоненты защищены от разрушения и высвобождаются постепенно.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="list-bullet"></div>
+                            <div class="list-text">
+                                <strong>Биомиметические пептиды</strong>
+                                <span>Идентичные коже молекулы для естественного восстановления упругости.</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <a href="#" class="btn btn-primary mt-4">Изучить исследования</a>
+                </div>
+                <div class="science-image-wrapper animate-on-scroll delay-1">
+                    <img src="assets/images/science-bg.png" alt="Science Laboratory" class="science-img">
+                    <div class="glass-card">
+                        <div class="stat-number">+48%</div>
+                        <div class="stat-text">Увлажненность кожи через 2 недели использования</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col brand-col">
+                    <a href="#" class="logo footer-logo">SKINMETRIC</a>
+                    <p class="footer-desc">Научный подход к уходу за кожей. Красота, подкрепленная данными и исследованиями.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Продукты</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Очищение</a></li>
+                        <li><a href="#">Сыворотки</a></li>
+                        <li><a href="#">Увлажнение</a></li>
+                        <li><a href="#">SPF защита</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Компания</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Исследования</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-heading">Подписка</h4>
+                    <p class="subscribe-text">Получайте советы от дерматологов и скидку 10% на первый заказ.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш Email" required class="subscribe-input">
+                        <button type="submit" class="btn btn-primary subscribe-btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 SKINMETRIC. Все права защищены.</p>
+                <div class="legal-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
